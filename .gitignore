@@ -150,3 +150,16 @@ media/
 
 sent_emails/
 
+# служебные и сгенерированные каталоги проекта
+/static/
+/static-dev/
+/html/
+.vendor/
+.vendor_meta/
+.tmp*/
+.pipcache/
+.deps/
+*.log
+
+# исходные шаблоны из корня репозитория перенесены в blogicum/templates
+
